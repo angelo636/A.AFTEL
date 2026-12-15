@@ -1,0 +1,213 @@
+﻿SKU,Categoria,Nome comercial,Descrição,Preço de venda (Kz),Imagem (URL),Disponibilidade,Marca,Garantia
+AFT-0001,Discos e armazenamento,SSD SATA 120 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0002,Discos e armazenamento,SSD SATA 128 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,32500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0003,Discos e armazenamento,SSD SATA 240 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,37500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0004,Discos e armazenamento,SSD SATA 256 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0005,Discos e armazenamento,SSD SATA 480 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,42500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0006,Discos e armazenamento,SSD SATA 500 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,55000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0007,Discos e armazenamento,SSD SATA 1 TB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,95000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0008,Discos e armazenamento,SSD M.2 SATA 256 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,55000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0009,Discos e armazenamento,SSD M.2 NVMe 256 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,50000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0010,Discos e armazenamento,SSD M.2 NVMe 512 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,75000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0011,Discos e armazenamento,SSD M.2 NVMe 1 TB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,115000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0012,Discos e armazenamento,"HDD SATA 2.5"" 500 GB",Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,55000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0013,Discos e armazenamento,"HDD SATA 2.5"" 1 TB",Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,100000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0014,Discos e armazenamento,"HDD SATA 3.5"" 1 TB",Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,85000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0015,Discos e armazenamento,"HDD SATA 3.5"" 2 TB",Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,120000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0016,Discos e armazenamento,Disco externo 1 TB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,100000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0017,Discos e armazenamento,Disco externo 2 TB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,145000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0018,Discos e armazenamento,Pen drive 16 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,7500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0019,Discos e armazenamento,Pen drive 32 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,9500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0020,Discos e armazenamento,Pen drive 64 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0021,Discos e armazenamento,Pen drive 128 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,18000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0022,Discos e armazenamento,Cartão microSD 32 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0023,Discos e armazenamento,Cartão microSD 64 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,17500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0024,Discos e armazenamento,Cartão microSD 128 GB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0025,Discos e armazenamento,"Caixa externa HDD 2.5""",Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0026,Discos e armazenamento,Adaptador SATA para USB,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0027,Discos e armazenamento,Cabo SATA,Dispositivo ou acessório de armazenamento. Confirmar interface e compatibilidade.,3500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0028,Memórias RAM,RAM DDR3 2 GB Desktop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0029,Memórias RAM,RAM DDR3 4 GB Desktop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",31000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0030,Memórias RAM,RAM DDR3 8 GB Desktop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",50000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0031,Memórias RAM,RAM DDR3 4 GB Laptop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0032,Memórias RAM,RAM DDR3 8 GB Laptop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",50000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0033,Memórias RAM,RAM DDR4 4 GB Desktop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",35000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0034,Memórias RAM,RAM DDR4 8 GB Desktop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",60000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0035,Memórias RAM,RAM DDR4 16 GB Desktop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",140000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0036,Memórias RAM,RAM DDR4 4 GB Laptop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0037,Memórias RAM,RAM DDR4 8 GB Laptop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",60000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0038,Memórias RAM,RAM DDR4 16 GB Laptop,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",110000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0039,Memórias RAM,RAM DDR5 8 GB,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",130000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0040,Memórias RAM,RAM DDR5 16 GB,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",260000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0041,Memórias RAM,RAM DDR5 32 GB,"Módulo de memória. Confirmar geração, frequência, formato e compatibilidade.",390000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0042,Peças para laptops,Teclado HP para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0043,Peças para laptops,Teclado Lenovo para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0044,Peças para laptops,Teclado Dell para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0045,Peças para laptops,Teclado Acer para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",23000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0046,Peças para laptops,Teclado Asus para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0047,Peças para laptops,Bateria HP para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0048,Peças para laptops,Bateria Lenovo para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0049,Peças para laptops,Bateria Dell para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",45000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0050,Peças para laptops,Bateria Acer para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0051,Peças para laptops,Bateria Asus para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",45000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0052,Peças para laptops,"Ecrã LCD 14""","Peça de substituição. Exige confirmação da marca, modelo e referência exata.",60000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0053,Peças para laptops,"Ecrã LED 15,6""","Peça de substituição. Exige confirmação da marca, modelo e referência exata.",65000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0054,Peças para laptops,"Ecrã 17,3""","Peça de substituição. Exige confirmação da marca, modelo e referência exata.",90000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0055,Peças para laptops,Touchpad para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0056,Peças para laptops,Carcaça inferior para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0057,Peças para laptops,Tampa superior para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0058,Peças para laptops,Dobradiças para laptop (par),"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0059,Peças para laptops,Carregador HP para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0060,Peças para laptops,Carregador Lenovo para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0061,Peças para laptops,Carregador Dell para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0062,Peças para laptops,Carregador Acer para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0063,Peças para laptops,Carregador Asus para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0064,Peças para laptops,Carregador universal para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0065,Peças para laptops,Conector DC Jack,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0066,Peças para laptops,Ventoinha para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0067,Peças para laptops,Cabo flat de ecrã,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0068,Peças para laptops,Cabo flat de teclado,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0069,Peças para laptops,Colunas internas para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0070,Peças para laptops,Webcam interna para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0071,Peças para laptops,Microfone interno para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0072,Peças para laptops,Moldura de ecrã para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0073,Peças para laptops,Kit de parafusos para laptop,"Peça de substituição. Exige confirmação da marca, modelo e referência exata.",4000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0074,Componentes para desktop,Motherboard DDR3,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",55000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0075,Componentes para desktop,Motherboard DDR4,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",100000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0076,Componentes para desktop,Motherboard DDR5,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",175000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0077,Componentes para desktop,Processador Intel Core i3,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",75000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0078,Componentes para desktop,Processador Intel Core i5,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",120000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0079,Componentes para desktop,Processador Intel Core i7,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",200000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0080,Componentes para desktop,Processador AMD Ryzen 3,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",75000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0081,Componentes para desktop,Processador AMD Ryzen 5,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",120000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0082,Componentes para desktop,Processador AMD Ryzen 7,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",200000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0083,Componentes para desktop,Fonte ATX 400 W,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",28000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0084,Componentes para desktop,Fonte ATX 500 W,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",35000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0085,Componentes para desktop,Fonte ATX 600 W,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",55000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0086,Componentes para desktop,Fonte ATX 750 W,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",85000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0087,Componentes para desktop,Placa gráfica básica,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",100000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0088,Componentes para desktop,Placa gráfica intermédia,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",250000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0089,Componentes para desktop,Placa gráfica profissional,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",500000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0090,Componentes para desktop,Placa de rede PCIe,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0091,Componentes para desktop,Placa de som PCIe,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0092,Componentes para desktop,Placa USB PCIe,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0093,Componentes para desktop,Ventoinha desktop,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0094,Componentes para desktop,Cooler de processador,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0095,Componentes para desktop,Dissipador de calor,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0096,Componentes para desktop,Caixa desktop,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",45000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0097,Componentes para desktop,Bateria CMOS CR2032,"Componente para computador desktop. Confirmar socket, formato e compatibilidade.",1500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0098,"Teclados, ratos e periféricos",Teclado USB básico,Periférico informático. Modelo e características sujeitos à confirmação.,10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0099,"Teclados, ratos e periféricos",Teclado sem fios,Periférico informático. Modelo e características sujeitos à confirmação.,22500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0100,"Teclados, ratos e periféricos",Teclado Bluetooth,Periférico informático. Modelo e características sujeitos à confirmação.,25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0101,"Teclados, ratos e periféricos",Teclado ergonómico,Periférico informático. Modelo e características sujeitos à confirmação.,35000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0102,"Teclados, ratos e periféricos",Teclado mecânico,Periférico informático. Modelo e características sujeitos à confirmação.,45000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0103,"Teclados, ratos e periféricos",Rato USB,Periférico informático. Modelo e características sujeitos à confirmação.,7500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0104,"Teclados, ratos e periféricos",Rato sem fios,Periférico informático. Modelo e características sujeitos à confirmação.,15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0105,"Teclados, ratos e periféricos",Rato Bluetooth,Periférico informático. Modelo e características sujeitos à confirmação.,22500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0106,"Teclados, ratos e periféricos",Rato ergonómico,Periférico informático. Modelo e características sujeitos à confirmação.,30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0107,"Teclados, ratos e periféricos",Kit teclado + rato,Periférico informático. Modelo e características sujeitos à confirmação.,22500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0108,"Teclados, ratos e periféricos",Webcam USB,Periférico informático. Modelo e características sujeitos à confirmação.,35000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0109,"Teclados, ratos e periféricos",Microfone USB,Periférico informático. Modelo e características sujeitos à confirmação.,30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0110,"Teclados, ratos e periféricos",Leitor de código de barras,Periférico informático. Modelo e características sujeitos à confirmação.,45000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0111,"Teclados, ratos e periféricos",Leitor de cartões,Periférico informático. Modelo e características sujeitos à confirmação.,10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0112,"Teclados, ratos e periféricos",Mesa digitalizadora,Periférico informático. Modelo e características sujeitos à confirmação.,75000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0113,Cabos e adaptadores,"Cabo HDMI 1,5 m","Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0114,Cabos e adaptadores,Cabo HDMI 3 m,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",7500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0115,Cabos e adaptadores,Cabo HDMI 5 m,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0116,Cabos e adaptadores,Cabo VGA,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0117,Cabos e adaptadores,Cabo DisplayPort,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0118,Cabos e adaptadores,Cabo USB-A,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",3500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0119,Cabos e adaptadores,Cabo USB-C,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0120,Cabos e adaptadores,Adaptador USB-C para HDMI,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0121,Cabos e adaptadores,Adaptador VGA para HDMI,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0122,Cabos e adaptadores,Hub USB 4 portas,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0123,Cabos e adaptadores,Docking station,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",65000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0124,Cabos e adaptadores,Adaptador Bluetooth USB,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0125,Cabos e adaptadores,Adaptador Wi-Fi USB,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",17500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0126,Cabos e adaptadores,Cabo de rede Cat5e (metro),"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",400,,Por encomenda,Variada,Conforme fornecedor
+AFT-0127,Cabos e adaptadores,Cabo de rede Cat6 (metro),"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",550,,Por encomenda,Variada,Conforme fornecedor
+AFT-0128,Cabos e adaptadores,Conector RJ45,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",750,,Por encomenda,Variada,Conforme fornecedor
+AFT-0129,Cabos e adaptadores,Filtro de linha,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0130,Cabos e adaptadores,Extensão elétrica,"Cabo ou adaptador. Confirmar comprimento, padrão e conectores.",10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0131,Áudio e multimédia,Auscultadores básicos,Acessório de áudio para computador e multimédia.,8000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0132,Áudio e multimédia,Headset com microfone,Acessório de áudio para computador e multimédia.,20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0133,Áudio e multimédia,Headset gaming,Acessório de áudio para computador e multimédia.,40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0134,Áudio e multimédia,Colunas para computador,Acessório de áudio para computador e multimédia.,18000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0135,Áudio e multimédia,Colunas Bluetooth,Acessório de áudio para computador e multimédia.,30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0136,Áudio e multimédia,Microfone externo,Acessório de áudio para computador e multimédia.,20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0137,Áudio e multimédia,Adaptador de áudio USB,Acessório de áudio para computador e multimédia.,5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0138,Áudio e multimédia,Placa de som USB,Acessório de áudio para computador e multimédia.,10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0139,Áudio e multimédia,Cabo P2,Acessório de áudio para computador e multimédia.,2500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0140,Áudio e multimédia,Adaptador P2/P3,Acessório de áudio para computador e multimédia.,3000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0141,Impressoras e consumíveis,Tinteiro HP preto,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,17500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0142,Impressoras e consumíveis,Tinteiro HP colorido,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0143,Impressoras e consumíveis,Tinteiro Canon,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0144,Impressoras e consumíveis,Tinteiro Epson,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0145,Impressoras e consumíveis,Toner HP básico,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0146,Impressoras e consumíveis,Toner HP profissional,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,55000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0147,Impressoras e consumíveis,Toner Brother,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,35000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0148,Impressoras e consumíveis,Toner Canon,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0149,Impressoras e consumíveis,Tinta Epson EcoTank,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0150,Impressoras e consumíveis,Tinta HP,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0151,Impressoras e consumíveis,Tambor de impressão,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,35000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0152,Impressoras e consumíveis,Cabeça de impressão,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,65000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0153,Impressoras e consumíveis,Rolo de alimentação,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0154,Impressoras e consumíveis,Cabo USB para impressora,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0155,Impressoras e consumíveis,Resma de papel A4,Consumível ou peça para impressora. Confirmar modelo exato do equipamento.,5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0156,Refrigeração e manutenção,Pasta térmica básica,"Material para limpeza, manutenção e reparação informática.",5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0157,Refrigeração e manutenção,Pasta térmica profissional,"Material para limpeza, manutenção e reparação informática.",12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0158,Refrigeração e manutenção,Pads térmicos,"Material para limpeza, manutenção e reparação informática.",7500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0159,Refrigeração e manutenção,Base refrigeradora para laptop,"Material para limpeza, manutenção e reparação informática.",22500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0160,Refrigeração e manutenção,Spray de ar comprimido,"Material para limpeza, manutenção e reparação informática.",8000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0161,Refrigeração e manutenção,Álcool isopropílico,"Material para limpeza, manutenção e reparação informática.",8000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0162,Refrigeração e manutenção,Escova antiestática,"Material para limpeza, manutenção e reparação informática.",3500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0163,Refrigeração e manutenção,Pulseira antiestática,"Material para limpeza, manutenção e reparação informática.",5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0164,Refrigeração e manutenção,Kit de chaves de precisão,"Material para limpeza, manutenção e reparação informática.",12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0165,Refrigeração e manutenção,Kit de abertura de laptop,"Material para limpeza, manutenção e reparação informática.",7500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0166,Refrigeração e manutenção,Organizador de cabos,"Material para limpeza, manutenção e reparação informática.",3500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0167,Energia e alimentação,Carregador universal para laptop,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0168,Energia e alimentação,Carregador USB-C para laptop,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0169,Energia e alimentação,UPS 650 VA,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",50000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0170,Energia e alimentação,UPS 850 VA,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",65000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0171,Energia e alimentação,UPS 1200 VA,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",100000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0172,Energia e alimentação,Estabilizador de tensão,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0173,Energia e alimentação,Protetor contra sobretensão,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0174,Energia e alimentação,Cabo de alimentação,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0175,Energia e alimentação,Adaptador de corrente,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",10000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0176,Energia e alimentação,Power bank para laptop,"Equipamento de alimentação elétrica. Confirmar potência, tensão e conectores.",75000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0177,Monitores e equipamentos complementares,"Monitor LED 19""",Equipamento complementar para posto de trabalho e informática.,60000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0178,Monitores e equipamentos complementares,"Monitor LED 22""",Equipamento complementar para posto de trabalho e informática.,85000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0179,Monitores e equipamentos complementares,"Monitor LED 24""",Equipamento complementar para posto de trabalho e informática.,110000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0180,Monitores e equipamentos complementares,"Monitor LED 27""",Equipamento complementar para posto de trabalho e informática.,170000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0181,Monitores e equipamentos complementares,Monitor profissional,Equipamento complementar para posto de trabalho e informática.,275000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0182,Monitores e equipamentos complementares,Projetor básico,Equipamento complementar para posto de trabalho e informática.,220000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0183,Monitores e equipamentos complementares,Projetor empresarial,Equipamento complementar para posto de trabalho e informática.,450000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0184,Monitores e equipamentos complementares,Suporte para monitor,Equipamento complementar para posto de trabalho e informática.,17500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0185,Monitores e equipamentos complementares,Braço articulado para monitor,Equipamento complementar para posto de trabalho e informática.,30000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0186,Monitores e equipamentos complementares,Base para laptop,Equipamento complementar para posto de trabalho e informática.,12500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0187,Monitores e equipamentos complementares,Mochila para laptop,Equipamento complementar para posto de trabalho e informática.,22500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0188,Monitores e equipamentos complementares,Bolsa para laptop,Equipamento complementar para posto de trabalho e informática.,15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0189,Monitores e equipamentos complementares,Tapete para rato,Equipamento complementar para posto de trabalho e informática.,5000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0190,Monitores e equipamentos complementares,Filtro de privacidade para ecrã,Equipamento complementar para posto de trabalho e informática.,25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0191,Monitores e equipamentos complementares,Leitor externo DVD,Equipamento complementar para posto de trabalho e informática.,22500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0192,Monitores e equipamentos complementares,Gravador externo DVD,Equipamento complementar para posto de trabalho e informática.,25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0193,Equipamentos de rede,Router Wi-Fi básico,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",40000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0194,Equipamentos de rede,Router Wi-Fi 6,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",75000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0195,Equipamentos de rede,Router profissional,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",175000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0196,Equipamentos de rede,Switch 5 portas,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",20000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0197,Equipamentos de rede,Switch 8 portas,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",25000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0198,Equipamentos de rede,Switch 16 portas,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",50000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0199,Equipamentos de rede,Switch 24 portas,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",85000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0200,Equipamentos de rede,Access Point,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",65000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0201,Equipamentos de rede,Repetidor Wi-Fi,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",22500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0202,Equipamentos de rede,Placa de rede USB,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0203,Equipamentos de rede,Placa de rede PCIe,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0204,Equipamentos de rede,Cabo UTP Cat5e (metro),"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",400,,Por encomenda,Variada,Conforme fornecedor
+AFT-0205,Equipamentos de rede,Cabo UTP Cat6 (metro),"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",550,,Por encomenda,Variada,Conforme fornecedor
+AFT-0206,Equipamentos de rede,Patch cord,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",3500,,Por encomenda,Variada,Conforme fornecedor
+AFT-0207,Equipamentos de rede,Conector RJ45,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",750,,Por encomenda,Variada,Conforme fornecedor
+AFT-0208,Equipamentos de rede,Patch panel,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",35000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0209,Equipamentos de rede,Rack de parede,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",75000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0210,Equipamentos de rede,Organizador de cabos para rack,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",8000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0211,Equipamentos de rede,Alicate de crimpagem,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",15000,,Por encomenda,Variada,Conforme fornecedor
+AFT-0212,Equipamentos de rede,Testador de cabos,"Equipamento ou acessório de rede. Confirmar padrão, portas e velocidade.",15000,,Por encomenda,Variada,Conforme fornecedor

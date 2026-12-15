@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Administrativo | Gestão Geral</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans min-h-screen">
+
+  <!-- ==================== TELA DE LOGIN ==================== -->
+  <div id="tela-login" class="min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-md p-8 rounded-3xl shadow-xl border border-slate-200">
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 rounded-2xl bg-slate-900 text-white flex items-center justify-center mx-auto mb-4 text-2xl">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <h1 class="text-2xl font-extrabold text-slate-900">Portal Administrativo</h1>
+        <p class="text-sm text-slate-500 mt-1">Gestão do Site Oficial & Sistema AngoManage</p>
+      </div>
+
+      <form onsubmit="autenticar(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">E-mail Administrativo</label>
+          <input type="email" id="login-email" value="admin@angomanage.ao" required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-700" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Senha</label>
+          <input type="password" id="login-senha" value="123456" required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-700" />
+        </div>
+        <p id="erro-msg" class="hidden text-xs text-red-600 font-semibold"></p>
+        <button type="submit" class="w-full bg-slate-900 hover:bg-blue-700 text-white font-bold py-3.5 rounded-xl transition cursor-pointer">
+          Entrar no Painel
+        </button>
+      </form>
+
+      <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+        <a href="index.html" class="text-slate-500 hover:text-slate-800">← Voltar ao Site</a>
+        <button onclick="entrarDireto()" class="text-blue-700 font-bold hover:underline cursor-pointer">
+          Entrar Direto (Sem Senha)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PAINEL ADMINISTRATIVO ==================== -->
+  <div id="tela-painel" class="hidden">
+    <!-- Barra Superior -->
+    <header class="bg-slate-900 text-white px-6 py-4 shadow">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="bg-blue-600 text-white text-xs font-bold px-2.5 py-1 rounded-lg">ADMIN</span>
+          <h2 class="font-bold text-lg">Painel de Controle — Site & AngoManage</h2>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="index.html" target="_blank" class="bg-white/10 hover:bg-white/20 text-xs font-semibold px-4 py-2 rounded-xl transition">
+            <i class="fa-solid fa-up-right-from-square mr-1"></i> Abrir Site Oficial
+          </a>
+          <button onclick="logout()" class="bg-red-600 hover:bg-red-700 text-xs font-semibold px-4 py-2 rounded-xl transition cursor-pointer">
+            Sair
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Conteúdo do Painel -->
+    <main class="max-w-7xl mx-auto px-4 py-8">
+      <!-- Cards de Resumo -->
+      <div class="grid sm:grid-cols-3 gap-6 mb-8">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <p class="text-xs font-bold uppercase text-slate-400">Empresas Ativas (AngoManage)</p>
+          <p class="text-3xl font-extrabold text-slate-900 mt-1">42</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <p class="text-xs font-bold uppercase text-slate-400">Receita Mensal Estimada</p>
+          <p class="text-3xl font-extrabold text-emerald-600 mt-1">1.470.000 Kz</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <p class="text-xs font-bold uppercase text-slate-400">Status do Servidor</p>
+          <p class="text-lg font-extrabold text-blue-700 mt-2">● Online e Sincronizado</p>
+        </div>
+      </div>
+
+      <!-- Formulário de Edição do Site e do AngoManage -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Bloco 1: Textos do Site Normal -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-base text-slate-900 mb-4 pb-2 border-b">
+            <i class="fa-solid fa-globe text-blue-700 mr-2"></i>Configurações do Site Normal
+          </h3>
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Nome da Empresa no Header</label>
+              <input type="text" id="cfg-nome" value="Grupo Empresarial" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Título Principal da Capa (Hero)</label>
+              <textarea id="cfg-titulo" rows="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">Inovação, Consultoria e Tecnologia para o Crescimento do Seu Negócio</textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bloco 2: Preços dos Planos AngoManage -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-base text-slate-900 mb-4 pb-2 border-b">
+            <i class="fa-solid fa-tags text-emerald-600 mr-2"></i>Planos e Preços AngoManage (Kz)
+          </h3>
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Plano Básico</label>
+              <input type="text" id="cfg-basico" value="15.000 Kz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Plano Profissional</label>
+              <input type="text" id="cfg-pro" value="35.000 Kz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Plano Corporativo</label>
+              <input type="text" id="cfg-corp" value="75.000 Kz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botão Salvar -->
+      <div class="mt-6 flex items-center gap-4">
+        <button onclick="salvarConfiguracoes()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-3.5 rounded-xl shadow transition cursor-pointer">
+          <i class="fa-solid fa-floppy-disk mr-2"></i> Salvar Alterações no Site
+        </button>
+        <span id="feedback-salvo" class="hidden text-sm font-bold text-emerald-700">
+          ✓ Salvo com sucesso! Atualize o index.html para ver.
+        </span>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function verificarSessao() {
+      if (sessionStorage.getItem('admin_ativo') === '1') {
+        document.getElementById('tela-login').classList.add('hidden');
+        document.getElementById('tela-painel').classList.remove('hidden');
+        carregarCampos();
+      }
+    }
+
+    function autenticar(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim();
+      const senha = document.getElementById('login-senha').value.trim();
+
+      if (email === 'admin@angomanage.ao' && senha === '123456') {
+        sessionStorage.setItem('admin_ativo', '1');
+        verificarSessao();
+      } else {
+        const erro = document.getElementById('erro-msg');
+        erro.textContent = 'E-mail ou senha incorretos.';
+        erro.classList.remove('hidden');
+      }
+    }
+
+    function entrarDireto() {
+      sessionStorage.setItem('admin_ativo', '1');
+      verificarSessao();
+    }
+
+    function logout() {
+      sessionStorage.removeItem('admin_ativo');
+      location.reload();
+    }
+
+    function carregarCampos() {
+      const dados = JSON.parse(localStorage.getItem('angomanage_config') || '{}');
+      if (dados.nomeEmpresa) document.getElementById('cfg-nome').value = dados.nomeEmpresa;
+      if (dados.heroTitulo) document.getElementById('cfg-titulo').value = dados.heroTitulo;
+      if (dados.precoBasico) document.getElementById('cfg-basico').value = dados.precoBasico;
+      if (dados.precoPro) document.getElementById('cfg-pro').value = dados.precoPro;
+      if (dados.precoCorp) document.getElementById('cfg-corp').value = dados.precoCorp;
+    }
+
+    function salvarConfiguracoes() {
+      const config = {
+        nomeEmpresa: document.getElementById('cfg-nome').value,
+        heroTitulo: document.getElementById('cfg-titulo').value,
+        precoBasico: document.getElementById('cfg-basico').value,
+        precoPro: document.getElementById('cfg-pro').value,
+        precoCorp: document.getElementById('cfg-corp').value,
+      };
+      localStorage.setItem('angomanage_config', JSON.stringify(config));
+
+      const msg = document.getElementById('feedback-salvo');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 3500);
+    }
+
+    verificarSessao();
+  </script>
+</body>
+</html>
