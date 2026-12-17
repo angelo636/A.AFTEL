@@ -1,201 +1,516 @@
 <!DOCTYPE html>
-<html lang="pt-AO">
+<html lang="pt-PT">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portal Administrativo | Gestão Geral</title>
+  <title>Painel Administrativo | A.FTEL – Soluções, Comércio e Serviços</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          },
+          colors: {
+            aftel: {
+              obsidian: '#070D19',
+              slate: '#0F1C32',
+              steel: '#162947',
+              cobalt: '#1D4ED8',
+              cyan: '#06B6D4',
+              amber: '#D97706',
+              amberLight: '#F59E0B',
+              surface: '#F4F6F9'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #F4F6F9; color: #0F172A; }
+    h1, h2, h3, h4, .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
 </head>
-<body class="bg-slate-100 text-slate-800 font-sans min-h-screen">
+<body class="antialiased">
 
-  <!-- ==================== TELA DE LOGIN ==================== -->
-  <div id="tela-login" class="min-h-screen flex items-center justify-center p-4">
-    <div class="bg-white w-full max-w-md p-8 rounded-3xl shadow-xl border border-slate-200">
-      <div class="text-center mb-6">
-        <div class="w-14 h-14 rounded-2xl bg-slate-900 text-white flex items-center justify-center mx-auto mb-4 text-2xl">
-          <i class="fa-solid fa-user-shield"></i>
+  <!-- ==================== ECRÃ DE LOGIN (BLOQUEIO) ==================== -->
+  <div id="login-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-aftel-obsidian px-4">
+    <div class="w-full max-w-md bg-aftel-slate border border-white/10 rounded-2xl p-8 shadow-2xl text-white">
+      <div class="flex flex-col items-center text-center mb-8">
+        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-aftel-cobalt to-aftel-cyan flex items-center justify-center font-display font-extrabold text-xl shadow-lg border border-white/20 mb-4">
+          AF
         </div>
-        <h1 class="text-2xl font-extrabold text-slate-900">Portal Administrativo</h1>
-        <p class="text-sm text-slate-500 mt-1">Gestão do Site Oficial & Sistema AngoManage</p>
+        <h1 class="text-2xl font-extrabold tracking-tight">Painel Administrativo</h1>
+        <p class="text-xs font-mono uppercase tracking-widest text-aftel-cyan mt-1">A.FTEL – Acesso Restrito</p>
       </div>
 
-      <form onsubmit="autenticar(event)" class="space-y-4">
+      <form id="login-form" class="space-y-5">
         <div>
-          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">E-mail Administrativo</label>
-          <input type="email" id="login-email" value="admin@angomanage.ao" required
-            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-700" />
+          <label for="access-code" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+            Código de Acesso
+          </label>
+          <input
+            type="password"
+            id="access-code"
+            placeholder="Introduza o código..."
+            required
+            class="w-full px-4 py-3 rounded-xl bg-aftel-obsidian border border-white/15 text-white placeholder-slate-500 font-mono focus:outline-none focus:border-aftel-cyan focus:ring-1 focus:ring-aftel-cyan transition"
+          />
+          <p id="login-error" class="hidden text-xs text-rose-400 mt-2 font-medium">
+            Código incorreto. Tente novamente.
+          </p>
         </div>
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Senha</label>
-          <input type="password" id="login-senha" value="123456" required
-            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-700" />
-        </div>
-        <p id="erro-msg" class="hidden text-xs text-red-600 font-semibold"></p>
-        <button type="submit" class="w-full bg-slate-900 hover:bg-blue-700 text-white font-bold py-3.5 rounded-xl transition cursor-pointer">
-          Entrar no Painel
+
+        <button
+          type="submit"
+          class="w-full py-3.5 rounded-xl bg-aftel-amber hover:bg-aftel-amberLight text-aftel-obsidian font-extrabold text-sm transition shadow-md cursor-pointer"
+        >
+          Entrar no Painel →
         </button>
       </form>
 
-      <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
-        <a href="index.html" class="text-slate-500 hover:text-slate-800">← Voltar ao Site</a>
-        <button onclick="entrarDireto()" class="text-blue-700 font-bold hover:underline cursor-pointer">
-          Entrar Direto (Sem Senha)
-        </button>
-      </div>
+      <p class="text-center text-[11px] text-slate-500 mt-6">
+        Área protegida. Apenas administradores autorizados da A.FTEL.
+      </p>
     </div>
   </div>
 
   <!-- ==================== PAINEL ADMINISTRATIVO ==================== -->
-  <div id="tela-painel" class="hidden">
-    <!-- Barra Superior -->
-    <header class="bg-slate-900 text-white px-6 py-4 shadow">
-      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <span class="bg-blue-600 text-white text-xs font-bold px-2.5 py-1 rounded-lg">ADMIN</span>
-          <h2 class="font-bold text-lg">Painel de Controle — Site & AngoManage</h2>
-        </div>
-        <div class="flex items-center gap-3">
-          <a href="index.html" target="_blank" class="bg-white/10 hover:bg-white/20 text-xs font-semibold px-4 py-2 rounded-xl transition">
-            <i class="fa-solid fa-up-right-from-square mr-1"></i> Abrir Site Oficial
-          </a>
-          <button onclick="logout()" class="bg-red-600 hover:bg-red-700 text-xs font-semibold px-4 py-2 rounded-xl transition cursor-pointer">
-            Sair
-          </button>
-        </div>
-      </div>
-    </header>
+  <div id="admin-app" class="hidden min-h-screen flex flex-col lg:flex-row">
 
-    <!-- Conteúdo do Painel -->
-    <main class="max-w-7xl mx-auto px-4 py-8">
-      <!-- Cards de Resumo -->
-      <div class="grid sm:grid-cols-3 gap-6 mb-8">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <p class="text-xs font-bold uppercase text-slate-400">Empresas Ativas (AngoManage)</p>
-          <p class="text-3xl font-extrabold text-slate-900 mt-1">42</p>
+    <!-- SIDEBAR -->
+    <aside class="w-full lg:w-64 bg-aftel-obsidian text-slate-300 flex flex-col shrink-0 border-b lg:border-b-0 lg:border-r border-white/10">
+      <div class="p-6 flex items-center gap-3 border-b border-white/10">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-aftel-cobalt to-aftel-cyan text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0">
+          AF
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <p class="text-xs font-bold uppercase text-slate-400">Receita Mensal Estimada</p>
-          <p class="text-3xl font-extrabold text-emerald-600 mt-1">1.470.000 Kz</p>
-        </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <p class="text-xs font-bold uppercase text-slate-400">Status do Servidor</p>
-          <p class="text-lg font-extrabold text-blue-700 mt-2">● Online e Sincronizado</p>
+        <div class="leading-tight">
+          <div class="font-display font-extrabold text-sm text-white">A.FTEL</div>
+          <div class="text-[10px] font-mono uppercase tracking-widest text-aftel-cyan">Admin Panel</div>
         </div>
       </div>
 
-      <!-- Formulário de Edição do Site e do AngoManage -->
-      <div class="grid md:grid-cols-2 gap-6">
-        <!-- Bloco 1: Textos do Site Normal -->
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <h3 class="font-bold text-base text-slate-900 mb-4 pb-2 border-b">
-            <i class="fa-solid fa-globe text-blue-700 mr-2"></i>Configurações do Site Normal
-          </h3>
-          <div class="space-y-4">
-            <div>
-              <label class="block text-xs font-bold text-slate-600 mb-1">Nome da Empresa no Header</label>
-              <input type="text" id="cfg-nome" value="Grupo Empresarial" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-600 mb-1">Título Principal da Capa (Hero)</label>
-              <textarea id="cfg-titulo" rows="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">Inovação, Consultoria e Tecnologia para o Crescimento do Seu Negócio</textarea>
-            </div>
-          </div>
-        </div>
-
-        <!-- Bloco 2: Preços dos Planos AngoManage -->
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <h3 class="font-bold text-base text-slate-900 mb-4 pb-2 border-b">
-            <i class="fa-solid fa-tags text-emerald-600 mr-2"></i>Planos e Preços AngoManage (Kz)
-          </h3>
-          <div class="space-y-4">
-            <div>
-              <label class="block text-xs font-bold text-slate-600 mb-1">Plano Básico</label>
-              <input type="text" id="cfg-basico" value="15.000 Kz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-600 mb-1">Plano Profissional</label>
-              <input type="text" id="cfg-pro" value="35.000 Kz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-600 mb-1">Plano Corporativo</label>
-              <input type="text" id="cfg-corp" value="75.000 Kz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Botão Salvar -->
-      <div class="mt-6 flex items-center gap-4">
-        <button onclick="salvarConfiguracoes()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-3.5 rounded-xl shadow transition cursor-pointer">
-          <i class="fa-solid fa-floppy-disk mr-2"></i> Salvar Alterações no Site
+      <nav class="flex-1 p-4 space-y-1.5 text-sm font-medium">
+        <button onclick="switchTab('dashboard')" id="nav-dashboard" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 rounded-xl bg-aftel-cobalt/20 text-white border border-aftel-cyan/30 transition cursor-pointer">
+          <span>📊</span> <span>Visão Geral</span>
         </button>
-        <span id="feedback-salvo" class="hidden text-sm font-bold text-emerald-700">
-          ✓ Salvo com sucesso! Atualize o index.html para ver.
-        </span>
+        <button onclick="switchTab('produtos')" id="nav-produtos" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-300 transition cursor-pointer">
+          <span>📦</span> <span>Catálogo Técnico</span>
+        </button>
+        <button onclick="switchTab('requisicoes')" id="nav-requisicoes" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-300 transition cursor-pointer">
+          <span>🧾</span> <span>Requisições</span>
+        </button>
+        <button onclick="switchTab('software')" id="nav-software" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-300 transition cursor-pointer">
+          <span>💻</span> <span>Software Ftel</span>
+        </button>
+        <button onclick="switchTab('configuracoes')" id="nav-configuracoes" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-300 transition cursor-pointer">
+          <span>⚙️</span> <span>Configurações</span>
+        </button>
+      </nav>
+
+      <div class="p-4 border-t border-white/10 space-y-2">
+        <a href="index.html" target="_blank" class="w-full flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-white/5 hover:bg-white/10 text-xs font-semibold text-slate-200 transition">
+          <span>↗ Ver Site Principal</span>
+        </a>
+        <button onclick="logout()" class="w-full flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 text-xs font-semibold text-rose-400 transition cursor-pointer">
+          <span>Terminar Sessão</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="flex-1 flex flex-col min-w-0">
+      <!-- Topbar -->
+      <header class="bg-white border-b border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-4 sticky top-0 z-20">
+        <div>
+          <h2 id="page-title" class="text-xl font-extrabold text-slate-900">Visão Geral</h2>
+          <p class="text-xs text-slate-500">Gestão centralizada A.FTEL – Soluções, Comércio e Serviços LDA</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-mono font-bold">
+            ● SISTEMA ATIVO
+          </span>
+        </div>
+      </header>
+
+      <div class="p-6 max-w-6xl w-full mx-auto space-y-6">
+
+        <!-- ABA: DASHBOARD -->
+        <section id="tab-dashboard" class="tab-section space-y-6">
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Produtos no Catálogo</div>
+              <div id="stat-produtos" class="text-3xl font-mono font-extrabold text-aftel-slate mt-2">0</div>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Requisições Registadas</div>
+              <div id="stat-requisicoes" class="text-3xl font-mono font-extrabold text-aftel-cobalt mt-2">0</div>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Preço Base Software</div>
+              <div id="stat-software-price" class="text-2xl font-mono font-extrabold text-aftel-amber mt-2">75.000 Kz</div>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">E-mail de Aquisições</div>
+              <div id="stat-email" class="text-sm font-mono font-bold text-slate-800 mt-3 truncate">ftel2024@gmail.com</div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="font-bold text-slate-900 mb-2">Bem-vindo ao Painel A.FTEL</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Use o menu lateral para adicionar ou editar equipamentos no <strong>Catálogo Técnico</strong>, acompanhar <strong>Requisições</strong>, atualizar o preço do <strong>Software de Facturação</strong> e gerir os contactos oficiais (e-mail e telefone). Todos os dados ficam guardados no armazenamento local do navegador.
+            </p>
+          </div>
+        </section>
+
+        <!-- ABA: CATÁLOGO DE PRODUTOS -->
+        <section id="tab-produtos" class="tab-section hidden space-y-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="font-bold text-slate-900 mb-4">Adicionar Novo Produto / Equipamento</h3>
+            <form id="produto-form" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <input type="text" id="prod-nome" placeholder="Nome do produto" required class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aftel-cobalt" />
+              <input type="text" id="prod-cat" placeholder="Categoria (ex: CCTV, TI)" required class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aftel-cobalt" />
+              <input type="number" id="prod-preco" placeholder="Preço em Kz" required class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-aftel-cobalt" />
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-aftel-slate hover:bg-aftel-cobalt text-white font-bold text-sm transition cursor-pointer">
+                + Adicionar Produto
+              </button>
+            </form>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-50 border-b border-slate-200 text-xs uppercase font-bold text-slate-500">
+                  <tr>
+                    <th class="px-6 py-3">Produto</th>
+                    <th class="px-6 py-3">Categoria</th>
+                    <th class="px-6 py-3">Preço (Kz)</th>
+                    <th class="px-6 py-3 text-right">Ações</th>
+                  </tr>
+                </thead>
+                <tbody id="produtos-tbody" class="divide-y divide-slate-200"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABA: REQUISIÇÕES -->
+        <section id="tab-requisicoes" class="tab-section hidden space-y-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="font-bold text-slate-900 mb-4">Registar Nova Requisição de Cliente</h3>
+            <form id="req-form" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <input type="text" id="req-cliente" placeholder="Nome do cliente / empresa" required class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aftel-cobalt" />
+              <input type="text" id="req-contacto" placeholder="Telefone ou e-mail" required class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aftel-cobalt" />
+              <input type="text" id="req-item" placeholder="Serviço / Equipamento" required class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aftel-cobalt" />
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-aftel-amber hover:bg-aftel-amberLight text-aftel-obsidian font-bold text-sm transition cursor-pointer">
+                + Registar
+              </button>
+            </form>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-50 border-b border-slate-200 text-xs uppercase font-bold text-slate-500">
+                  <tr>
+                    <th class="px-6 py-3">Cliente</th>
+                    <th class="px-6 py-3">Contacto</th>
+                    <th class="px-6 py-3">Pedido</th>
+                    <th class="px-6 py-3">Estado</th>
+                    <th class="px-6 py-3 text-right">Ações</th>
+                  </tr>
+                </thead>
+                <tbody id="req-tbody" class="divide-y divide-slate-200"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABA: SOFTWARE FTEL -->
+        <section id="tab-software" class="tab-section hidden space-y-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm max-w-2xl space-y-5">
+            <div>
+              <h3 class="font-bold text-slate-900">Configuração do Software de Facturação</h3>
+              <p class="text-xs text-slate-500 mt-1">Altere o preço base e a descrição exibida para os clientes.</p>
+            </div>
+            <form id="software-form" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Nome do Software</label>
+                <input type="text" id="sw-nome" value="Ftel – Software de Facturação e Gestão" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aftel-cobalt" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Preço Base (Kz)</label>
+                <input type="number" id="sw-preco" value="75000" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-aftel-cobalt" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">E-mail de Aquisição</label>
+                <input type="email" id="sw-email" value="ftel2024@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-aftel-cobalt" />
+              </div>
+              <button type="submit" class="px-6 py-2.5 rounded-xl bg-aftel-cobalt hover:bg-blue-700 text-white font-bold text-sm transition cursor-pointer">
+                Guardar Alterações
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <!-- ABA: CONFIGURAÇÕES GERAIS -->
+        <section id="tab-configuracoes" class="tab-section hidden space-y-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm max-w-2xl space-y-5">
+            <div>
+              <h3 class="font-bold text-slate-900">Contactos Institucionais A.FTEL</h3>
+              <p class="text-xs text-slate-500 mt-1">Defina os dados oficiais de contacto da empresa.</p>
+            </div>
+            <form id="config-form" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">E-mail Oficial</label>
+                <input type="email" id="cfg-email" value="ftel2024@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-aftel-cobalt" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Telefone / WhatsApp</label>
+                <input type="text" id="cfg-telefone" value="+244 958 647 873" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-aftel-cobalt" />
+              </div>
+              <button type="submit" class="px-6 py-2.5 rounded-xl bg-aftel-slate hover:bg-aftel-cobalt text-white font-bold text-sm transition cursor-pointer">
+                Guardar Contactos
+              </button>
+            </form>
+          </div>
+        </section>
+
       </div>
     </main>
   </div>
 
+  <!-- NOTIFICAÇÃO TOAST -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-aftel-obsidian text-white px-5 py-3 rounded-xl shadow-xl border border-aftel-cyan/30 text-sm font-semibold"></div>
+
   <script>
-    function verificarSessao() {
-      if (sessionStorage.getItem('admin_ativo') === '1') {
-        document.getElementById('tela-login').classList.add('hidden');
-        document.getElementById('tela-painel').classList.remove('hidden');
-        carregarCampos();
+    const ADMIN_CODE = 'aaftel2026';
+
+    // Estado inicial no localStorage
+    const defaultProdutos = [
+      { id: 1, nome: 'Kit CCTV 4 Câmaras HD', cat: 'Segurança Electrónica', preco: 185000 },
+      { id: 2, nome: 'Software de Facturação Ftel', cat: 'Software', preco: 75000 }
+    ];
+    const defaultReqs = [
+      { id: 1, cliente: 'Empresa Exemplo LDA', contacto: '+244 923 000 000', item: 'Software Ftel (AGT)', estado: 'Pendente' }
+    ];
+
+    function getProdutos() {
+      return JSON.parse(localStorage.getItem('aftel_produtos')) || defaultProdutos;
+    }
+    function saveProdutos(list) {
+      localStorage.setItem('aftel_produtos', JSON.stringify(list));
+    }
+    function getReqs() {
+      return JSON.parse(localStorage.getItem('aftel_reqs')) || defaultReqs;
+    }
+    function saveReqs(list) {
+      localStorage.setItem('aftel_reqs', JSON.stringify(list));
+    }
+    function getConfig() {
+      return JSON.parse(localStorage.getItem('aftel_config')) || {
+        email: 'ftel2024@gmail.com',
+        telefone: '+244 958 647 873',
+        swNome: 'Ftel – Software de Facturação e Gestão',
+        swPreco: 75000
+      };
+    }
+    function saveConfig(cfg) {
+      localStorage.setItem('aftel_config', JSON.stringify(cfg));
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 2800);
+    }
+
+    function formatKz(val) {
+      return Number(val).toLocaleString('pt-PT') + ' Kz';
+    }
+
+    // Autenticação
+    function checkAuth() {
+      if (sessionStorage.getItem('aftel_admin_auth') === 'true') {
+        document.getElementById('login-screen').classList.add('hidden');
+        document.getElementById('admin-app').classList.remove('hidden');
+        renderAll();
       }
     }
 
-    function autenticar(e) {
+    document.getElementById('login-form').addEventListener('submit', (e) => {
       e.preventDefault();
-      const email = document.getElementById('login-email').value.trim();
-      const senha = document.getElementById('login-senha').value.trim();
-
-      if (email === 'admin@angomanage.ao' && senha === '123456') {
-        sessionStorage.setItem('admin_ativo', '1');
-        verificarSessao();
+      const input = document.getElementById('access-code').value.trim();
+      const err = document.getElementById('login-error');
+      if (input === ADMIN_CODE) {
+        sessionStorage.setItem('aftel_admin_auth', 'true');
+        err.classList.add('hidden');
+        checkAuth();
       } else {
-        const erro = document.getElementById('erro-msg');
-        erro.textContent = 'E-mail ou senha incorretos.';
-        erro.classList.remove('hidden');
+        err.classList.remove('hidden');
       }
-    }
-
-    function entrarDireto() {
-      sessionStorage.setItem('admin_ativo', '1');
-      verificarSessao();
-    }
+    });
 
     function logout() {
-      sessionStorage.removeItem('admin_ativo');
+      sessionStorage.removeItem('aftel_admin_auth');
       location.reload();
     }
 
-    function carregarCampos() {
-      const dados = JSON.parse(localStorage.getItem('angomanage_config') || '{}');
-      if (dados.nomeEmpresa) document.getElementById('cfg-nome').value = dados.nomeEmpresa;
-      if (dados.heroTitulo) document.getElementById('cfg-titulo').value = dados.heroTitulo;
-      if (dados.precoBasico) document.getElementById('cfg-basico').value = dados.precoBasico;
-      if (dados.precoPro) document.getElementById('cfg-pro').value = dados.precoPro;
-      if (dados.precoCorp) document.getElementById('cfg-corp').value = dados.precoCorp;
+    // Navegação entre abas
+    const titles = {
+      dashboard: 'Visão Geral',
+      produtos: 'Catálogo Técnico',
+      requisicoes: 'Requisições de Clientes',
+      software: 'Software Ftel',
+      configuracoes: 'Configurações Gerais'
+    };
+
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-section').forEach(s => s.classList.add('hidden'));
+      document.getElementById('tab-' + tab).classList.remove('hidden');
+      document.getElementById('page-title').textContent = titles[tab];
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('bg-aftel-cobalt/20', 'text-white', 'border', 'border-aftel-cyan/30');
+        btn.classList.add('text-slate-300');
+      });
+      const activeBtn = document.getElementById('nav-' + tab);
+      activeBtn.classList.add('bg-aftel-cobalt/20', 'text-white', 'border', 'border-aftel-cyan/30');
+      activeBtn.classList.remove('text-slate-300');
     }
 
-    function salvarConfiguracoes() {
-      const config = {
-        nomeEmpresa: document.getElementById('cfg-nome').value,
-        heroTitulo: document.getElementById('cfg-titulo').value,
-        precoBasico: document.getElementById('cfg-basico').value,
-        precoPro: document.getElementById('cfg-pro').value,
-        precoCorp: document.getElementById('cfg-corp').value,
-      };
-      localStorage.setItem('angomanage_config', JSON.stringify(config));
+    // Renderização
+    function renderAll() {
+      const produtos = getProdutos();
+      const reqs = getReqs();
+      const cfg = getConfig();
 
-      const msg = document.getElementById('feedback-salvo');
-      msg.classList.remove('hidden');
-      setTimeout(() => msg.classList.add('hidden'), 3500);
+      document.getElementById('stat-produtos').textContent = produtos.length;
+      document.getElementById('stat-requisicoes').textContent = reqs.length;
+      document.getElementById('stat-software-price').textContent = formatKz(cfg.swPreco);
+      document.getElementById('stat-email').textContent = cfg.email;
+
+      document.getElementById('sw-nome').value = cfg.swNome;
+      document.getElementById('sw-preco').value = cfg.swPreco;
+      document.getElementById('sw-email').value = cfg.email;
+      document.getElementById('cfg-email').value = cfg.email;
+      document.getElementById('cfg-telefone').value = cfg.telefone;
+
+      // Tabela de Produtos
+      const pBody = document.getElementById('produtos-tbody');
+      pBody.innerHTML = produtos.map(p => `
+        <tr class="hover:bg-slate-50">
+          <td class="px-6 py-3.5 font-semibold text-slate-900">${p.nome}</td>
+          <td class="px-6 py-3.5 text-slate-600">${p.cat}</td>
+          <td class="px-6 py-3.5 font-mono font-bold text-aftel-slate">${formatKz(p.preco)}</td>
+          <td class="px-6 py-3.5 text-right">
+            <button onclick="deleteProduto(${p.id})" class="text-xs font-bold text-rose-600 hover:text-rose-800 cursor-pointer">Remover</button>
+          </td>
+        </tr>
+      `).join('') || `<tr><td colspan="4" class="px-6 py-6 text-center text-slate-400">Nenhum produto registado.</td></tr>`;
+
+      // Tabela de Requisições
+      const rBody = document.getElementById('req-tbody');
+      rBody.innerHTML = reqs.map(r => `
+        <tr class="hover:bg-slate-50">
+          <td class="px-6 py-3.5 font-semibold text-slate-900">${r.cliente}</td>
+          <td class="px-6 py-3.5 text-slate-600 font-mono text-xs">${r.contacto}</td>
+          <td class="px-6 py-3.5 text-slate-700">${r.item}</td>
+          <td class="px-6 py-3.5">
+            <span class="px-2.5 py-1 rounded-full text-xs font-bold ${r.estado === 'Concluído' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">${r.estado}</span>
+          </td>
+          <td class="px-6 py-3.5 text-right space-x-3">
+            <button onclick="toggleReq(${r.id})" class="text-xs font-bold text-aftel-cobalt hover:underline cursor-pointer">${r.estado === 'Concluído' ? 'Reabrir' : 'Concluir'}</button>
+            <button onclick="deleteReq(${r.id})" class="text-xs font-bold text-rose-600 hover:underline cursor-pointer">Apagar</button>
+          </td>
+        </tr>
+      `).join('') || `<tr><td colspan="5" class="px-6 py-6 text-center text-slate-400">Nenhuma requisição registada.</td></tr>`;
     }
 
-    verificarSessao();
+    // Ações de Produtos
+    document.getElementById('produto-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const list = getProdutos();
+      list.push({
+        id: Date.now(),
+        nome: document.getElementById('prod-nome').value.trim(),
+        cat: document.getElementById('prod-cat').value.trim(),
+        preco: Number(document.getElementById('prod-preco').value)
+      });
+      saveProdutos(list);
+      e.target.reset();
+      renderAll();
+      showToast('Produto adicionado ao catálogo!');
+    });
+
+    function deleteProduto(id) {
+      saveProdutos(getProdutos().filter(p => p.id !== id));
+      renderAll();
+      showToast('Produto removido.');
+    }
+
+    // Ações de Requisições
+    document.getElementById('req-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const list = getReqs();
+      list.unshift({
+        id: Date.now(),
+        cliente: document.getElementById('req-cliente').value.trim(),
+        contacto: document.getElementById('req-contacto').value.trim(),
+        item: document.getElementById('req-item').value.trim(),
+        estado: 'Pendente'
+      });
+      saveReqs(list);
+      e.target.reset();
+      renderAll();
+      showToast('Requisição registada!');
+    });
+
+    function toggleReq(id) {
+      const list = getReqs().map(r => r.id === id ? { ...r, estado: r.estado === 'Concluído' ? 'Pendente' : 'Concluído' } : r);
+      saveReqs(list);
+      renderAll();
+    }
+
+    function deleteReq(id) {
+      saveReqs(getReqs().filter(r => r.id !== id));
+      renderAll();
+      showToast('Requisição apagada.');
+    }
+
+    // Ações Software & Configurações
+    document.getElementById('software-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const cfg = getConfig();
+      cfg.swNome = document.getElementById('sw-nome').value.trim();
+      cfg.swPreco = Number(document.getElementById('sw-preco').value);
+      cfg.email = document.getElementById('sw-email').value.trim();
+      saveConfig(cfg);
+      renderAll();
+      showToast('Dados do software atualizados!');
+    });
+
+    document.getElementById('config-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const cfg = getConfig();
+      cfg.email = document.getElementById('cfg-email').value.trim();
+      cfg.telefone = document.getElementById('cfg-telefone').value.trim();
+      saveConfig(cfg);
+      renderAll();
+      showToast('Contactos institucionais guardados!');
+    });
+
+    checkAuth();
   </script>
 </body>
 </html>
